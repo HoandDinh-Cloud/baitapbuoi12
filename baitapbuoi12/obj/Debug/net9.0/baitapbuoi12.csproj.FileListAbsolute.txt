@@ -1,0 +1,14 @@
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\obj\Debug\net9.0\baitapbuoi12.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\obj\Debug\net9.0\baitapbuoi12.AssemblyInfoInputs.cache
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\obj\Debug\net9.0\baitapbuoi12.AssemblyInfo.cs
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\obj\Debug\net9.0\baitapbuoi12.csproj.CoreCompileInputs.cache
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\bin\Debug\net9.0\baitapbuoi12.exe
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\bin\Debug\net9.0\baitapbuoi12.deps.json
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\bin\Debug\net9.0\baitapbuoi12.runtimeconfig.json
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\bin\Debug\net9.0\baitapbuoi12.dll
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\bin\Debug\net9.0\baitapbuoi12.pdb
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\obj\Debug\net9.0\baitapbuoi12.dll
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\obj\Debug\net9.0\refint\baitapbuoi12.dll
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\obj\Debug\net9.0\baitapbuoi12.pdb
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\obj\Debug\net9.0\baitapbuoi12.genruntimeconfig.cache
+C:\Users\ADMIN\RiderProjects\baitapbuoi12\baitapbuoi12\obj\Debug\net9.0\ref\baitapbuoi12.dll

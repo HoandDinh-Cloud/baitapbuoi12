@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "baitapbuoi12/1.0.0": {
+        "runtime": {
+          "baitapbuoi12.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "baitapbuoi12/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
